@@ -38,7 +38,6 @@ class ProductsController < ApplicationController
     redirect_to products_path
   end
 
-
   private
     def set_product
       @product = Product.find(params[:id])
@@ -46,6 +45,6 @@ class ProductsController < ApplicationController
 
 
     def product_params
-      params.expect(product: [ :name ])
+      params.expect(product: [ :name, :description ])
     end
 end
